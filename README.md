@@ -1,8 +1,8 @@
-# pacific-rs-west-papua-krusik-mortars-master-litigation
+# pacific-rs-west-papua-master-litigation
 
 **Track:** `Current` (Track B) - **Continent:** `pacific` - **Offending nation:** `RS` - **Location:** `ID-West-Papua` (Kiwirok District) - **Event:** Serbian Krušik 81mm mortars dropped on eight West Papuan villages (Oct 2021)
 
-This repository is a **GRA Track-B per-nation foundation repo**, created 2026-12-18 by the owner-directed split of `pacific-us-west-papua-december-2026-unrest-master-litigation` (whose offending nation is `US` / Freeport-McMoRan as main culprit). Naming contract v1: see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
+This repository is a **GRA Track-B per-nation foundation repo**, created 2026-12-18 by the owner-directed split of `pacific-us-west-papua-master-litigation` (whose offending nation is `US` / Freeport-McMoRan as main culprit). Naming contract v1: see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
 
 ## Scope
 
