@@ -13,7 +13,7 @@ The repository preserves public-record evidence about an active conflict situati
 
 ## Reporting a Vulnerability or Breach
 1. **Do not create a public issue** for suspected evidence tampering, compromised keys/tokens, or unauthorized commits.
-2. Submit a confidential report via GitHub Private Vulnerability Reporting / Security Advisories on `GlobalRestitutionAlliance/current-pacific-rs-id-west-papua-krusik-mortars`.
+2. Submit a confidential report via GitHub Private Vulnerability Reporting / Security Advisories on `GlobalRestitutionAlliance/moana-melanesia-rs-id-west-papua-krusik-mortars-master-litigation`.
 3. For suspected corruption of a hashed artifact: recompute its SHA-256 against the citation index and manifest, quarantine the file, and record the incident in the custody log.
 
 ## Reversion Protocol
